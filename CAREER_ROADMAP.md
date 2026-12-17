@@ -1,6 +1,6 @@
 # Career Roadmap: AI Engineer
 
-**Timeline:** December 2026 – June 2027  
+**Timeline:** January 2027 – June 2027  
 **Primary target:** Entry-level AI Engineer / Applied AI Developer  
 **Supporting skill set:** Python backend development, full-stack application development, machine learning, and practical AI integration.
 
@@ -42,7 +42,7 @@ Do not try to master every item simultaneously. Prioritize Python, SQL, FastAPI,
 
 ## 2. Six-month implementation plan
 
-### Month 1 — December 2026: Python and software engineering foundations
+### Month 1 — January 2027: Python and software engineering foundations
 
 **Focus**
 - Strengthen Python fundamentals: functions, collections, OOP, exceptions, modules, files, and virtual environments.
@@ -57,7 +57,7 @@ Do not try to master every item simultaneously. Prioritize Python, SQL, FastAPI,
 - A small SQL-backed application or data-analysis project.
 - A record of solved DSA problems with explanations.
 
-### Month 2 — January 2027: Backend development
+### Month 2 — February 2027: Backend development
 
 **Focus**
 - Learn HTTP, JSON, REST conventions, status codes, and API design.
@@ -72,7 +72,7 @@ Do not try to master every item simultaneously. Prioritize Python, SQL, FastAPI,
 - Automated tests for core endpoints.
 - A deployed demo if a reliable free hosting option is available.
 
-### Month 3 — February 2027: Machine learning foundations
+### Month 3 — March 2027: Machine learning foundations
 
 **Focus**
 - Learn supervised and unsupervised learning concepts.
@@ -88,7 +88,7 @@ Do not try to master every item simultaneously. Prioritize Python, SQL, FastAPI,
 - Baseline comparisons and honest limitations.
 - A clear explanation of why the selected metrics fit the task.
 
-### Month 4 — March 2027: Applied AI and LLM applications
+### Month 4 — April 2027: Applied AI and LLM applications
 
 **Focus**
 - Understand tokens, context windows, prompting, and model limitations.
@@ -104,7 +104,7 @@ Do not try to master every item simultaneously. Prioritize Python, SQL, FastAPI,
 - Clear source attribution in generated answers.
 - A documented discussion of hallucination risks, privacy, and limitations.
 
-### Month 5 — April 2027: Full-stack integration and deployment
+### Month 5 — May 2027: Full-stack integration and deployment
 
 **Focus**
 - Learn React components, state, props, hooks, and API calls.
@@ -120,7 +120,7 @@ Do not try to master every item simultaneously. Prioritize Python, SQL, FastAPI,
 - A deployment or reproducible local setup.
 - Screenshots, architecture diagram, and a strong project README.
 
-### Month 6 — May–June 2027: Portfolio, interview preparation, and applications
+### Month 6 — June 2027: Portfolio, interview preparation, and applications
 
 **Focus**
 - Improve the strongest projects instead of starting many unfinished ones.
