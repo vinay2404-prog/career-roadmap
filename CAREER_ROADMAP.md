@@ -1,6 +1,6 @@
 # Career Roadmap: AI Engineer
 
-**Timeline:** January 2027 – June 2027  
+**Timeline:** December 2026 – June 2027 (portfolio preparation in December; structured learning from January)  
 **Primary target:** Entry-level AI Engineer / Applied AI Developer  
 **Supporting skill set:** Python backend development, full-stack application development, machine learning, and practical AI integration.
 
@@ -40,7 +40,33 @@ Do not try to master every item simultaneously. Prioritize Python, SQL, FastAPI,
 
 ---
 
-## 2. Six-month implementation plan
+## 2. December 2026: Portfolio preparation
+
+Use December to present your existing work professionally before starting the January learning roadmap. This is a preparation month, not a separate intensive technology-learning phase.
+
+**Focus**
+- Create or improve a personal portfolio website that introduces you, your skills, and your projects.
+- Polish the GitHub profiles and READMEs for JALNETRA and HemoScan AI.
+- Add clear project descriptions, features, technology stacks, setup instructions, screenshots, and limitations.
+- Pin your strongest repositories on GitHub and remove or archive unfinished experiments that weaken the presentation.
+- Prepare a first version of your resume and LinkedIn profile around Python, backend development, data/ML, and applied AI.
+- Check that project links, screenshots, installation steps, and demo links actually work.
+
+**Deliverables**
+- A working personal portfolio website (keep the first version simple and responsive).
+- Two polished flagship project READMEs: JALNETRA and HemoScan AI.
+- An updated GitHub profile with relevant pinned repositories.
+- A first-draft resume and updated LinkedIn profile.
+- A short project explanation for each flagship project that you can use in interviews.
+
+**Suggested order**
+1. Start with the portfolio structure and About section.
+2. Add JALNETRA and HemoScan AI project pages/cards with accurate details.
+3. Add skills, GitHub, LinkedIn, and contact links.
+4. Test the website on desktop and mobile, then publish it using a free hosting option if available.
+5. Review the resume and project descriptions for accuracy. Do not claim skills, results, or features you cannot demonstrate.
+
+## 3. Six-month implementation plan
 
 ### Month 1 — January 2027: Python and software engineering foundations
 
@@ -139,7 +165,7 @@ Do not try to master every item simultaneously. Prioritize Python, SQL, FastAPI,
 
 ---
 
-## 3. Portfolio projects
+## 4. Portfolio projects
 
 Prioritize quality, evidence, and clear documentation. These projects build on existing work rather than requiring a collection of unrelated demos.
 
@@ -203,7 +229,7 @@ Build this only after the first three projects are stable. It is a stretch proje
 
 ---
 
-## 4. Weekly study routine
+## 5. Weekly study routine
 
 Use a sustainable routine alongside MSc classes and assignments. Adjust the hours during exams; consistency matters more than an unrealistic daily target.
 
@@ -228,7 +254,7 @@ Keep a weekly log containing what you learned, what you built, what failed, and 
 
 ---
 
-## 5. Free learning resources
+## 6. Free learning resources
 
 Prefer official documentation and free courses. Some platforms offer optional paid certificates or features; the learning material linked here can be accessed without purchasing a course.
 
@@ -252,7 +278,7 @@ Prefer official documentation and free courses. Some platforms offer optional pa
 
 ---
 
-## 6. Job-readiness targets
+## 7. Job-readiness targets
 
 By the end of this roadmap, aim to be able to:
 
@@ -281,9 +307,16 @@ Tailor the resume to each role. For backend applications, emphasize Python, Fast
 
 ---
 
-## 7. Progress tracker
+## 8. Progress tracker
 
 Update this checklist as you complete work. Completion means you can demonstrate the skill or deliverable, not merely that you watched a tutorial.
+
+### December portfolio preparation
+- [ ] Personal portfolio website created and published
+- [ ] JALNETRA README and screenshots polished
+- [ ] HemoScan AI README and screenshots polished
+- [ ] GitHub profile and pinned repositories updated
+- [ ] First-draft resume and LinkedIn profile updated
 
 ### Foundations
 - [ ] Python fundamentals and OOP
@@ -316,7 +349,7 @@ Update this checklist as you complete work. Completion means you can demonstrate
 
 ---
 
-## 8. Working principles
+## 9. Working principles
 
 1. **Build while learning.** Every major topic should produce a working artifact.
 2. **Do not exaggerate results.** Report only experiments and metrics that were actually measured.
